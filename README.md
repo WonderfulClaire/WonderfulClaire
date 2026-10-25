@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://wonderfulclaire.github.io/academic-homepage/">Academic homepage</a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0007-5311-0122">ORCID</a> &nbsp;·&nbsp;
   <a href="mailto:wk1924321@163.com">Email</a> &nbsp;·&nbsp;
   <a href="https://x.com/ClaireWangke">X</a>
 </p>
@@ -11,6 +12,14 @@
 I'm an M.S. student at **Tsinghua University**, based in Shenzhen. I work on **LLM post-training and tool-using agents**, with a background in **multimodal learning and speech/audio processing**.
 
 I like turning ideas into systems you can run, inspect, and improve—from learning objectives and agent interactions to training code and experiment reports.
+
+## Current research focus
+
+- **Generative recommendation:** studying unified generation, candidate attribution, and the boundary between model, strategy, ranking, and feedback gains.
+- **Speech enhancement:** studying content-preserving enhancement under nonstationary noise and competing speakers.
+- **Verifiable post-training:** building evaluation loops where rewards, trajectories, and held-out behavior can be inspected independently.
+
+I keep public claims tied to runnable protocols, measured outcomes, and explicit evidence boundaries.
 
 ## Featured study · Foundation models
 
