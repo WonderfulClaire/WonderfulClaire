@@ -42,9 +42,10 @@ I keep public claims tied to runnable protocols, measured outcomes, and explicit
 ## A connected research toolkit
 
 <p align="center">
-  <img src="assets/project-map.svg" width="100%" alt="Foundations: RL From Scratch and Go agent exercises. Learning loops: harnesses, trajectories, verifiers, SFT and GRPO. Applications: 5G diagnosis, multimodal learning, and spatial audio." />
+  <img src="assets/project-map.svg" width="100%" alt="Foundations: Kimi K3, RL From Scratch, Go agent exercises, and math notes. Learning loops: harnesses, trajectories, verifiers, SFT/GRPO, and reward audits. Domain systems: 5G diagnosis, multimodal audit, speech, spatial audio, and generative recommendation." />
 </p>
 
 The common thread is **learning from interaction**: build an environment, follow the signal through the update, and measure what changes.
 
-Explore more: [Go agent exercises](https://github.com/WonderfulClaire/agent-hard-way) · [JobNebula](https://github.com/WonderfulClaire/JobNebula) · [Research training guide](https://github.com/WonderfulClaire/research-training-guide) · [Learning hub](https://github.com/WonderfulClaire/claire-learning-hub)
+- **Research & engineering:** [Go agent exercises](https://github.com/WonderfulClaire/agent-hard-way) · [BeamBench](https://github.com/WonderfulClaire/BeamBench) · [Wearable math foundations](https://github.com/WonderfulClaire/smart-wearable-math-foundations) · [Research training guide](https://github.com/WonderfulClaire/research-training-guide)
+- **Open-source guides & apps:** [Awesome TOEFL 2026](https://github.com/WonderfulClaire/awesome-toefl) · [JobNebula](https://github.com/WonderfulClaire/JobNebula) · [Finance learning roadmap](https://github.com/WonderfulClaire/finance-learning-roadmap) · [Learning hub](https://github.com/WonderfulClaire/claire-learning-hub)
